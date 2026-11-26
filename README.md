@@ -1,6 +1,6 @@
 # Guinyote
 
-A browser version of **guiñote**, the Spanish trick-taking card game, built as an MVP for a hackathon organised by **Nayar Systems** (September 2023), where it won **2nd place**.
+A browser version of **guiñote**, the Spanish trick-taking card game, built as an MVP for a student contest organised by **Xarxatec Activa** and judged by **Nayar Systems** (September 2023), where it won **2nd place**.
 
 It is written in plain JavaScript (ES modules), HTML and CSS, with no frameworks or dependencies.
 
